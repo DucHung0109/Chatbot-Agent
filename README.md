@@ -1,6 +1,6 @@
 A conversational AI coworker prototype built with Python and LangGraph-style workflows. It simulates a persona-driven assistant that can chat with a user, maintain memory, generate hints, and persist context for later use.
 
-![Flow](flow.drawio.png)
+![Flow](Flow.drawio.png)
 
 ## Overview
 
