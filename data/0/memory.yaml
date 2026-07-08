@@ -1,0 +1,16 @@
+version: 1
+
+facts:
+  - budget: 100
+  - member: 5
+
+summary:
+  - The budget is set to 100.
+  - There are 5 members in the group.
+
+relationships:
+  - trust: 0.75
+  - respect: 0.62
+  - frustration: 0.18
+  - engagement: 0.91
+  - stuck: 0.9

@@ -1,0 +1,6 @@
+python-dotenv
+pydantic
+PyYAML
+langchain-core
+langgraph
+langchain-groq

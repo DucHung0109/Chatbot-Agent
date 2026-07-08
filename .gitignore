@@ -1,0 +1,9 @@
+.env
+__pycache__/
+
+*.yaml
+!example_pm.yaml
+
+data/*
+!data/0
+!data/0/**
