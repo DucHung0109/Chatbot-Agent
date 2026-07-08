@@ -46,8 +46,7 @@ Create or update the environment file at the project root:
 
 ```env
 GROQ_API=your_groq_api_key
-GEMINI_API=your_gemini_api_key
-memory=E:/Edtronaut/data/
+memory="your-memory-path"
 UPDATE_INTERVAL=5
 ```
 
